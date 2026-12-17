@@ -13,7 +13,7 @@ def repeat_all_messages(message):
     try:
         bot.send_message(message.chat.id, message.text)
     except ApiTelegramException as error:
-        print(f"Помилка. Код: {error.error_code}")
+        print(f"Помилка. Код помилки: {error.error_code}")
 
 
 if __name__ == '__main__':
